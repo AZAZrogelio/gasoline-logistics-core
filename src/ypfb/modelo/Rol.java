@@ -1,0 +1,5 @@
+package ypfb.modelo;
+
+public enum Rol {
+    CONDUCTOR, SUPERVISOR, GERENTE_OPERACIONES, GERENTE_GENERAL, ADMINISTRADOR
+}
